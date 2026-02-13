@@ -1,0 +1,6 @@
+[python]
+symbol = ""
+format = "via [$symbol$version]($style) "
+
+[package]
+disabled = true
